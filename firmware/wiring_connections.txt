@@ -1,0 +1,43 @@
+
+
+
+MOR DECODER KART
+const int I2S_BCLK = 10; // Bit Clock (BCLK) -> PCM5102 BCK
+const int I2S_LRCK = 9;  // Word Clock (LRCK) -> PCM5102 LRCK
+const int I2S_DOUT = 8;  // Data Out (SD) -> PCM5102 DIN
+VIN 3V
+GND GND
+SCK BOŞ
+
+BREADBOARDDA TAKILI MIKROFON
+#define I2S_WS_PIN 4  // Word Select (WS) pini, "LRC" pini
+#define I2S_SD_PIN 5  // Serial Data (SD) pini, "DOUT" pini
+#define I2S_SCK_PIN 6 // Serial Clock (SCK) pini, "BCLK" pini
+GND GND
+VCC 3V
+SEI GND
+
+
+MOR KARTTAN AMFIYE GIDEN PINLER
+
+ROUT R
+AGND GND
+
+
+AMFI PİNLER
+5V PİL KUTUSUNDAN GELİYOR
+GND PİLİN GNDSİ
+R+ VE R- HOPARLÖR
+
+
+
+Esp32 3.3v 
+
+Mikrofon - Role - Nem sensoru - Decoder
+
+
+NASIL ÇALIŞTIRILI
+
+Konumda cmd açılıp alttaki kod girilir
+
+python speechtotextgui2pompa.py

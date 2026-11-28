@@ -1,0 +1,7 @@
+model,toolchain,flash_kb,peak_ram_kb,latency_us_mean,latency_us_sd,energy_per_inf_uJ,mae_pc,r2_pc,mae_esp32,r2_esp32,data_origin
+RF,m2cgen,2002.14,0.6,58.73,5.1,49.92,2.8356,0.9817,2.8356,0.9817,measured
+RF,emlearn (int16),454.96,0.4,91.31,7.85,77.616,2.8356,0.9817,2.8355,0.9817,measured
+XGBoost,m2cgen,46.23,0.5,13.74,0.49,11.679,2.3164,0.9878,2.3164,0.9878,measured
+XGBoost,emlearn (int16),10.6,0.3,20.84,0.61,17.711,2.3164,0.9878,2.3186,0.9877,measured
+ANN (FP32),TFLite Micro,63.76,3.25,80.12,1.58,68.102,3.062,0.9771,3.062,0.9771,measured
+ANN (INT8),TFLite Micro,65.65,2.69,36.94,0.82,31.401,3.062,0.9771,3.0424,0.9779,measured

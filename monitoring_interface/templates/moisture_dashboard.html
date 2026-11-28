@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moisture Monitoring System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fas fa-seedling"></i>
+                <h2>MoistureMonitor</h2>
+            </div>
+            <div class="menu">
+                <div class="menu-item active">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </div>
+            </div>
+            <div class="system-status">
+                <div class="status-item" id="connection-status">
+                    <i class="fas fa-wifi"></i>
+                    <span>Not Connected</span>
+                </div>
+                <div class="status-item" id="pump-status">
+                    <i class="fas fa-tint"></i>
+                    <span>Pump: Off</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <h1>Moisture Monitoring Dashboard</h1>
+                <div class="last-update" id="last-update">Last update: Never</div>
+            </div>
+
+            <!-- Main Moisture Display -->
+            <div class="moisture-display">
+                <div class="moisture-gauge">
+                    <div class="gauge-container">
+                        <div class="gauge-value" id="moisture-gauge-value">--</div>
+                        <div class="gauge-label">Soil Moisture</div>
+                        <div class="gauge-circle">
+                            <div class="gauge-fill" id="gauge-fill"></div>
+                            <div class="gauge-center"></div>
+                        </div>
+                        <div class="gauge-status" id="moisture-status">Unknown</div>
+                    </div>
+                </div>
+                <div class="gauge-control-panel">
+                    <div class="status-panel">
+                        <div class="status-title">Status</div>
+                        <div class="status-info" id="detailed-status">Checking system status...</div>
+                    </div>
+                    <div class="pump-controls">
+                        <div class="control-title">Pump Controls</div>
+                        <div class="btn-group">
+                            <button id="pump-on-btn" class="btn btn-primary">
+                                <i class="fas fa-play"></i> Start Pump
+                            </button>
+                            <button id="pump-off-btn" class="btn btn-danger">
+                                <i class="fas fa-stop"></i> Stop Pump
+                            </button>
+                        </div>
+                    </div>
+                    <div class="control-actions">
+                        <button id="refresh-btn" class="btn btn-secondary">
+                            <i class="fas fa-sync-alt"></i> Refresh Data
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History Charts -->
+            <div class="charts-container">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Moisture History (Last 7 Days)</h3>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="moisture-chart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Recent Manual Activations</h3>
+                    </div>
+                    <div class="chart-body">
+                        <div class="activations-list" id="activations-list">
+                            <div class="loading-message">Loading activation history...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Messages -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Modal for alerts -->
+    <div class="modal" id="alert-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Alert</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body" id="modal-body">
+                Alert message here.
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary close-modal">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html> 

@@ -1,0 +1,6 @@
+{
+  "raw_rows": 1010,
+  "removed_rows": 10,
+  "clean_rows": 1000,
+  "note": "Yalnızca fiziksel olarak imkansız sensör hataları çıkarıldı; >3SD uzun sulamalar korundu."
+}

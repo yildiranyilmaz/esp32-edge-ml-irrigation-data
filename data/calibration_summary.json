@@ -1,0 +1,8 @@
+{
+  "theta_a": -0.05690694362718928,
+  "theta_b": 173.85982554374826,
+  "theta_R2": 0.9997340920411344,
+  "Q_cal_L_per_s": 0.014757500000000002,
+  "Q_cal_sd": 0.0002685017352237816,
+  "thresholds_note": "%30 ~ solma sınırına yakın, %60 ~ tarla kapasitesine yakın (varsayım)"
+}

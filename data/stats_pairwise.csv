@@ -1,0 +1,201 @@
+level,metric,test,contrast,estimate,ci_lo,ci_hi,p,p_adj
+daily,water_L_day,LMM (ref=S1),C(scenario)[T.S1b],0.14266,0.01251,0.27282,0.03169,
+daily,water_L_day,LMM (ref=S1),C(scenario)[T.S1c],0.14824,0.01809,0.2784,0.02559,
+daily,water_L_day,LMM (ref=S1),C(scenario)[T.S2],0.14922,0.01907,0.27938,0.02463,
+daily,water_L_day,LMM (ref=S1),C(scenario)[T.S3],0.03933,-0.09083,0.16949,0.55367,
+daily,water_L_day,Games-Howell,S1 vs S1b,-0.14266,-0.27665,-0.00868,0.23746,0.23746
+daily,water_L_day,Games-Howell,S1 vs S1c,-0.14824,-0.27471,-0.02178,0.15755,0.15755
+daily,water_L_day,Games-Howell,S1 vs S2,-0.14922,-0.28474,-0.01371,0.20807,0.20807
+daily,water_L_day,Games-Howell,S1 vs S3,-0.03933,-0.10472,0.02606,0.76318,0.76318
+daily,water_L_day,Games-Howell,S1b vs S1c,-0.00558,-0.16494,0.15378,0.99999,0.99999
+daily,water_L_day,Games-Howell,S1b vs S2,-0.00656,-0.17319,0.16007,0.99999,0.99999
+daily,water_L_day,Games-Howell,S1b vs S3,0.10333,-0.01362,0.22028,0.42569,0.42569
+daily,water_L_day,Games-Howell,S1c vs S2,-0.00098,-0.16162,0.15966,1.0,1.0
+daily,water_L_day,Games-Howell,S1c vs S3,0.10891,0.00067,0.21716,0.29632,0.29632
+daily,water_L_day,Games-Howell,S2 vs S3,0.10989,-0.0088,0.22859,0.37833,0.37833
+daily,water_L_day,Dunn-Bonferroni,S1 vs S1b,-1.38692,,,0.16547,1.0
+daily,water_L_day,Dunn-Bonferroni,S1 vs S1c,-0.94,,,0.34722,1.0
+daily,water_L_day,Dunn-Bonferroni,S1 vs S2,-1.64034,,,0.10093,1.0
+daily,water_L_day,Dunn-Bonferroni,S1 vs S3,-1.17398,,,0.2404,1.0
+daily,water_L_day,Dunn-Bonferroni,S1b vs S1c,0.44692,,,0.65493,1.0
+daily,water_L_day,Dunn-Bonferroni,S1b vs S2,-0.25342,,,0.79994,1.0
+daily,water_L_day,Dunn-Bonferroni,S1b vs S3,0.21294,,,0.83138,1.0
+daily,water_L_day,Dunn-Bonferroni,S1c vs S2,-0.70034,,,0.48371,1.0
+daily,water_L_day,Dunn-Bonferroni,S1c vs S3,-0.23399,,,0.815,1.0
+daily,water_L_day,Dunn-Bonferroni,S2 vs S3,0.46635,,,0.64096,1.0
+daily,energy_Wh_day,LMM (ref=S1),C(scenario)[T.S1b],0.00696,0.00059,0.01333,0.03213,
+daily,energy_Wh_day,LMM (ref=S1),C(scenario)[T.S1c],0.00724,0.00087,0.0136,0.02595,
+daily,energy_Wh_day,LMM (ref=S1),C(scenario)[T.S2],0.00728,0.00091,0.01365,0.02501,
+daily,energy_Wh_day,LMM (ref=S1),C(scenario)[T.S3],0.00191,-0.00446,0.00828,0.55686,
+daily,energy_Wh_day,Games-Howell,S1 vs S1b,-0.00696,-0.01352,-0.0004,0.24028,0.24028
+daily,energy_Wh_day,Games-Howell,S1 vs S1c,-0.00724,-0.01343,-0.00104,0.15979,0.15979
+daily,energy_Wh_day,Games-Howell,S1 vs S2,-0.00728,-0.01392,-0.00065,0.21067,0.21067
+daily,energy_Wh_day,Games-Howell,S1 vs S3,-0.00191,-0.00511,0.0013,0.76963,0.76963
+daily,energy_Wh_day,Games-Howell,S1b vs S1c,-0.00027,-0.00807,0.00752,0.99999,0.99999
+daily,energy_Wh_day,Games-Howell,S1b vs S2,-0.00032,-0.00847,0.00783,0.99999,0.99999
+daily,energy_Wh_day,Games-Howell,S1b vs S3,0.00505,-0.00067,0.01078,0.42634,0.42634
+daily,energy_Wh_day,Games-Howell,S1c vs S2,-5e-05,-0.00791,0.00781,1.0,1.0
+daily,energy_Wh_day,Games-Howell,S1c vs S3,0.00533,3e-05,0.01062,0.29684,0.29684
+daily,energy_Wh_day,Games-Howell,S2 vs S3,0.00537,-0.00043,0.01118,0.37903,0.37903
+daily,energy_Wh_day,Dunn-Bonferroni,S1 vs S1b,-1.38692,,,0.16547,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1 vs S1c,-0.94,,,0.34722,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1 vs S2,-1.64034,,,0.10093,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1 vs S3,-1.17398,,,0.2404,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1b vs S1c,0.44692,,,0.65493,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1b vs S2,-0.25342,,,0.79994,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1b vs S3,0.21294,,,0.83138,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1c vs S2,-0.70034,,,0.48371,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S1c vs S3,-0.23399,,,0.815,1.0
+daily,energy_Wh_day,Dunn-Bonferroni,S2 vs S3,0.46635,,,0.64096,1.0
+daily,sm_std,LMM (ref=S1),C(scenario)[T.S1b],1.85431,1.25194,2.45668,0.0,
+daily,sm_std,LMM (ref=S1),C(scenario)[T.S1c],1.9508,1.34843,2.55317,0.0,
+daily,sm_std,LMM (ref=S1),C(scenario)[T.S2],2.13287,1.53049,2.73524,0.0,
+daily,sm_std,LMM (ref=S1),C(scenario)[T.S3],-0.84604,-1.44842,-0.24367,0.00591,
+daily,sm_std,Games-Howell,S1 vs S1b,-1.85431,-2.47467,-1.23395,0.0,0.0
+daily,sm_std,Games-Howell,S1 vs S1c,-1.9508,-2.50536,-1.39624,0.0,0.0
+daily,sm_std,Games-Howell,S1 vs S2,-2.13287,-2.72807,-1.53766,0.0,0.0
+daily,sm_std,Games-Howell,S1 vs S3,0.84604,0.58228,1.10981,0.0,0.0
+daily,sm_std,Games-Howell,S1b vs S1c,-0.09649,-0.84513,0.65215,0.99908,0.99908
+daily,sm_std,Games-Howell,S1b vs S2,-0.27856,-1.05778,0.50067,0.95582,0.95582
+daily,sm_std,Games-Howell,S1b vs S3,2.70036,2.13247,3.26824,0.0,0.0
+daily,sm_std,Games-Howell,S1c vs S2,-0.18207,-0.90999,0.54586,0.98808,0.98808
+daily,sm_std,Games-Howell,S1c vs S3,2.79684,2.30169,3.292,0.0,0.0
+daily,sm_std,Games-Howell,S2 vs S3,2.97891,2.43862,3.5192,0.0,0.0
+daily,sm_std,Dunn-Bonferroni,S1 vs S1b,-4.41175,,,1e-05,0.0001
+daily,sm_std,Dunn-Bonferroni,S1 vs S1c,-4.80685,,,0.0,2e-05
+daily,sm_std,Dunn-Bonferroni,S1 vs S2,-5.13962,,,0.0,0.0
+daily,sm_std,Dunn-Bonferroni,S1 vs S3,3.71545,,,0.0002,0.00203
+daily,sm_std,Dunn-Bonferroni,S1b vs S1c,-0.39511,,,0.69276,1.0
+daily,sm_std,Dunn-Bonferroni,S1b vs S2,-0.72787,,,0.46669,1.0
+daily,sm_std,Dunn-Bonferroni,S1b vs S3,8.1272,,,0.0,0.0
+daily,sm_std,Dunn-Bonferroni,S1c vs S2,-0.33276,,,0.73931,1.0
+daily,sm_std,Dunn-Bonferroni,S1c vs S3,8.52231,,,0.0,0.0
+daily,sm_std,Dunn-Bonferroni,S2 vs S3,8.85507,,,0.0,0.0
+daily,time_in_target_40_60_pct,LMM (ref=S1),C(scenario)[T.S1b],48.43622,39.16628,57.70616,0.0,
+daily,time_in_target_40_60_pct,LMM (ref=S1),C(scenario)[T.S1c],50.87778,41.60784,60.14772,0.0,
+daily,time_in_target_40_60_pct,LMM (ref=S1),C(scenario)[T.S2],44.18244,34.91251,53.45238,0.0,
+daily,time_in_target_40_60_pct,LMM (ref=S1),C(scenario)[T.S3],35.06467,25.79473,44.33461,0.0,
+daily,time_in_target_40_60_pct,Games-Howell,S1 vs S1b,-48.43622,-56.50359,-40.36886,0.0,0.0
+daily,time_in_target_40_60_pct,Games-Howell,S1 vs S1c,-50.87778,-58.73693,-43.01862,0.0,0.0
+daily,time_in_target_40_60_pct,Games-Howell,S1 vs S2,-44.18244,-52.75978,-35.60511,0.0,0.0
+daily,time_in_target_40_60_pct,Games-Howell,S1 vs S3,-35.06467,-47.66361,-22.46573,1e-05,1e-05
+daily,time_in_target_40_60_pct,Games-Howell,S1b vs S1c,-2.44156,-7.86552,2.98241,0.9027,0.9027
+daily,time_in_target_40_60_pct,Games-Howell,S1b vs S2,4.25378,-2.16679,10.67435,0.69282,0.69282
+daily,time_in_target_40_60_pct,Games-Howell,S1b vs S3,13.37156,2.12939,24.61373,0.15015,0.15015
+daily,time_in_target_40_60_pct,Games-Howell,S1c vs S2,6.69533,0.53841,12.85225,0.21713,0.21713
+daily,time_in_target_40_60_pct,Games-Howell,S1c vs S3,15.81311,4.71941,26.90682,0.05351,0.05351
+daily,time_in_target_40_60_pct,Games-Howell,S2 vs S3,9.11778,-2.49577,20.73133,0.54166,0.54166
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1 vs S1b,-6.61398,,,0.0,0.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1 vs S1c,-6.76133,,,0.0,0.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1 vs S2,-5.793,,,0.0,0.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1 vs S3,-5.97112,,,0.0,0.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1b vs S1c,-0.14736,,,0.88285,1.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1b vs S2,0.82098,,,0.41166,1.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1b vs S3,0.64286,,,0.52032,1.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1c vs S2,0.96833,,,0.33288,1.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S1c vs S3,0.79021,,,0.4294,1.0
+daily,time_in_target_40_60_pct,Dunn-Bonferroni,S2 vs S3,-0.17812,,,0.85863,1.0
+daily,irrig_events_day,LMM (ref=S1),C(scenario)[T.S1b],-0.04444,-0.22741,0.13853,0.63401,
+daily,irrig_events_day,LMM (ref=S1),C(scenario)[T.S1c],-0.0,-0.18297,0.18297,1.0,
+daily,irrig_events_day,LMM (ref=S1),C(scenario)[T.S2],-0.04444,-0.22741,0.13853,0.63401,
+daily,irrig_events_day,LMM (ref=S1),C(scenario)[T.S3],0.48889,0.30592,0.67186,0.0,
+daily,irrig_events_day,Games-Howell,S1 vs S1b,0.04444,-0.16423,0.25312,0.99353,0.99353
+daily,irrig_events_day,Games-Howell,S1 vs S1c,0.0,-0.20889,0.20889,1.0,1.0
+daily,irrig_events_day,Games-Howell,S1 vs S2,0.04444,-0.16423,0.25312,0.99353,0.99353
+daily,irrig_events_day,Games-Howell,S1 vs S3,-0.48889,-0.63659,-0.34118,0.0,0.0
+daily,irrig_events_day,Games-Howell,S1b vs S1c,-0.04444,-0.25312,0.16423,0.99353,0.99353
+daily,irrig_events_day,Games-Howell,S1b vs S2,0.0,-0.20847,0.20847,1.0,1.0
+daily,irrig_events_day,Games-Howell,S1b vs S3,-0.53333,-0.68075,-0.38592,0.0,0.0
+daily,irrig_events_day,Games-Howell,S1c vs S2,0.04444,-0.16423,0.25312,0.99353,0.99353
+daily,irrig_events_day,Games-Howell,S1c vs S3,-0.48889,-0.63659,-0.34118,0.0,0.0
+daily,irrig_events_day,Games-Howell,S2 vs S3,-0.53333,-0.68075,-0.38592,0.0,0.0
+daily,irrig_events_day,Dunn-Bonferroni,S1 vs S1b,0.36434,,,0.7156,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1 vs S1c,0.0,,,1.0,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1 vs S2,0.36434,,,0.7156,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1 vs S3,-4.00774,,,6e-05,0.00061
+daily,irrig_events_day,Dunn-Bonferroni,S1b vs S1c,-0.36434,,,0.7156,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1b vs S2,0.0,,,1.0,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1b vs S3,-4.37208,,,1e-05,0.00012
+daily,irrig_events_day,Dunn-Bonferroni,S1c vs S2,0.36434,,,0.7156,1.0
+daily,irrig_events_day,Dunn-Bonferroni,S1c vs S3,-4.00774,,,6e-05,0.00061
+daily,irrig_events_day,Dunn-Bonferroni,S2 vs S3,-4.37208,,,1e-05,0.00012
+pot_15d,water_L_15d,Games-Howell,S1 vs S1b,-2.13997,-2.83792,-1.44201,0.04163,0.04163
+pot_15d,water_L_15d,Games-Howell,S1 vs S1c,-2.22367,-2.80272,-1.64461,0.01583,0.01583
+pot_15d,water_L_15d,Games-Howell,S1 vs S2,-2.23837,-2.53443,-1.9423,0.00999,0.00999
+pot_15d,water_L_15d,Games-Howell,S1 vs S3,-0.58997,-0.8792,-0.30074,0.16755,0.16755
+pot_15d,water_L_15d,Games-Howell,S1b vs S1c,-0.0837,-0.89311,0.72571,0.99944,0.99944
+pot_15d,water_L_15d,Games-Howell,S1b vs S2,-0.0984,-0.73675,0.53995,0.99669,0.99669
+pot_15d,water_L_15d,Games-Howell,S1b vs S3,1.55,0.91479,2.18521,0.12189,0.12189
+pot_15d,water_L_15d,Games-Howell,S1c vs S2,-0.0147,-0.52032,0.49092,1.0,1.0
+pot_15d,water_L_15d,Games-Howell,S1c vs S3,1.6337,1.13205,2.13535,0.0714,0.0714
+pot_15d,water_L_15d,Games-Howell,S2 vs S3,1.6484,1.58514,1.71166,0.00118,0.00118
+pot_15d,water_L_15d,Dunn-Bonferroni,S1 vs S1b,-2.28218,,,0.02248,0.22479
+pot_15d,water_L_15d,Dunn-Bonferroni,S1 vs S1c,-2.64733,,,0.00811,0.08113
+pot_15d,water_L_15d,Dunn-Bonferroni,S1 vs S2,-2.46475,,,0.01371,0.13711
+pot_15d,water_L_15d,Dunn-Bonferroni,S1 vs S3,-0.82158,,,0.41131,1.0
+pot_15d,water_L_15d,Dunn-Bonferroni,S1b vs S1c,-0.36515,,,0.715,1.0
+pot_15d,water_L_15d,Dunn-Bonferroni,S1b vs S2,-0.18257,,,0.85513,1.0
+pot_15d,water_L_15d,Dunn-Bonferroni,S1b vs S3,1.46059,,,0.14413,1.0
+pot_15d,water_L_15d,Dunn-Bonferroni,S1c vs S2,0.18257,,,0.85513,1.0
+pot_15d,water_L_15d,Dunn-Bonferroni,S1c vs S3,1.82574,,,0.06789,0.67889
+pot_15d,water_L_15d,Dunn-Bonferroni,S2 vs S3,1.64317,,,0.10035,1.0
+pot_15d,energy_Wh_15d,Games-Howell,S1 vs S1b,-0.10443,-0.13861,-0.07026,0.04193,0.04193
+pot_15d,energy_Wh_15d,Games-Howell,S1 vs S1c,-0.10853,-0.13685,-0.08022,0.01583,0.01583
+pot_15d,energy_Wh_15d,Games-Howell,S1 vs S2,-0.10923,-0.12374,-0.09473,0.01016,0.01016
+pot_15d,energy_Wh_15d,Games-Howell,S1 vs S3,-0.02863,-0.04281,-0.01446,0.17045,0.17045
+pot_15d,energy_Wh_15d,Games-Howell,S1b vs S1c,-0.0041,-0.0437,0.0355,0.99944,0.99944
+pot_15d,energy_Wh_15d,Games-Howell,S1b vs S2,-0.0048,-0.03605,0.02645,0.99673,0.99673
+pot_15d,energy_Wh_15d,Games-Howell,S1b vs S3,0.0758,0.0447,0.1069,0.12213,0.12213
+pot_15d,energy_Wh_15d,Games-Howell,S1c vs S2,-0.0007,-0.0254,0.024,1.0,1.0
+pot_15d,energy_Wh_15d,Games-Howell,S1c vs S3,0.0799,0.05539,0.10441,0.07128,0.07128
+pot_15d,energy_Wh_15d,Games-Howell,S2 vs S3,0.0806,0.07754,0.08366,0.00116,0.00116
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1 vs S1b,-2.28218,,,0.02248,0.22479
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1 vs S1c,-2.64733,,,0.00811,0.08113
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1 vs S2,-2.46475,,,0.01371,0.13711
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1 vs S3,-0.82158,,,0.41131,1.0
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1b vs S1c,-0.36515,,,0.715,1.0
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1b vs S2,-0.18257,,,0.85513,1.0
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1b vs S3,1.46059,,,0.14413,1.0
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1c vs S2,0.18257,,,0.85513,1.0
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S1c vs S3,1.82574,,,0.06789,0.67889
+pot_15d,energy_Wh_15d,Dunn-Bonferroni,S2 vs S3,1.64317,,,0.10035,1.0
+plant,fresh_biomass_g,Games-Howell,S1 vs S1b,-9.12,-11.08169,-7.15831,0.00444,0.00444
+plant,fresh_biomass_g,Games-Howell,S1 vs S1c,-9.79333,-11.28773,-8.29894,0.00203,0.00203
+plant,fresh_biomass_g,Games-Howell,S1 vs S2,-10.10333,-12.24035,-7.96631,0.00531,0.00531
+plant,fresh_biomass_g,Games-Howell,S1 vs S3,-5.73333,-8.34846,-3.1182,0.08355,0.08355
+plant,fresh_biomass_g,Games-Howell,S1b vs S1c,-0.67333,-2.4035,1.05683,0.92679,0.92679
+plant,fresh_biomass_g,Games-Howell,S1b vs S2,-0.98333,-3.29139,1.32472,0.90655,0.90655
+plant,fresh_biomass_g,Games-Howell,S1b vs S3,3.38667,0.63001,6.14332,0.29424,0.29424
+plant,fresh_biomass_g,Games-Howell,S1c vs S2,-0.31,-2.23668,1.61668,0.99659,0.99659
+plant,fresh_biomass_g,Games-Howell,S1c vs S3,4.06,1.61375,6.50625,0.19695,0.19695
+plant,fresh_biomass_g,Games-Howell,S2 vs S3,4.37,1.48594,7.25406,0.17553,0.17553
+plant,fresh_biomass_g,Dunn-Bonferroni,S1 vs S1b,-2.19089,,,0.02846,0.2846
+plant,fresh_biomass_g,Dunn-Bonferroni,S1 vs S1c,-2.73861,,,0.00617,0.0617
+plant,fresh_biomass_g,Dunn-Bonferroni,S1 vs S2,-2.46475,,,0.01371,0.13711
+plant,fresh_biomass_g,Dunn-Bonferroni,S1 vs S3,-0.82158,,,0.41131,1.0
+plant,fresh_biomass_g,Dunn-Bonferroni,S1b vs S1c,-0.54772,,,0.58388,1.0
+plant,fresh_biomass_g,Dunn-Bonferroni,S1b vs S2,-0.27386,,,0.78419,1.0
+plant,fresh_biomass_g,Dunn-Bonferroni,S1b vs S3,1.36931,,,0.1709,1.0
+plant,fresh_biomass_g,Dunn-Bonferroni,S1c vs S2,0.27386,,,0.78419,1.0
+plant,fresh_biomass_g,Dunn-Bonferroni,S1c vs S3,1.91703,,,0.05523,0.55234
+plant,fresh_biomass_g,Dunn-Bonferroni,S2 vs S3,1.64317,,,0.10035,1.0
+plant,wue_g_per_L,Games-Howell,S1 vs S1b,-0.04667,-0.82314,0.72981,0.99992,0.99992
+plant,wue_g_per_L,Games-Howell,S1 vs S1c,-0.10333,-0.87981,0.67314,0.99824,0.99824
+plant,wue_g_per_L,Games-Howell,S1 vs S2,-0.13333,-0.94402,0.67735,0.99626,0.99626
+plant,wue_g_per_L,Games-Howell,S1 vs S3,-0.80333,-1.74286,0.1362,0.53317,0.53317
+plant,wue_g_per_L,Games-Howell,S1b vs S1c,-0.05667,-0.3989,0.28557,0.99658,0.99658
+plant,wue_g_per_L,Games-Howell,S1b vs S2,-0.08667,-0.5007,0.32736,0.99151,0.99151
+plant,wue_g_per_L,Games-Howell,S1b vs S3,-0.75667,-1.38668,-0.12665,0.3427,0.3427
+plant,wue_g_per_L,Games-Howell,S1c vs S2,-0.03,-0.44403,0.38403,0.99986,0.99986
+plant,wue_g_per_L,Games-Howell,S1c vs S3,-0.7,-1.33002,-0.06998,0.38876,0.38876
+plant,wue_g_per_L,Games-Howell,S2 vs S3,-0.67,-1.34173,0.00173,0.4377,0.4377
+plant,wue_g_per_L,Dunn-Bonferroni,S1 vs S1b,-0.36515,,,0.715,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1 vs S1c,-0.54772,,,0.58388,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1 vs S2,-0.63901,,,0.52282,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1 vs S3,-2.0996,,,0.03576,0.35764
+plant,wue_g_per_L,Dunn-Bonferroni,S1b vs S1c,-0.18257,,,0.85513,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1b vs S2,-0.27386,,,0.78419,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1b vs S3,-1.73445,,,0.08284,0.82837
+plant,wue_g_per_L,Dunn-Bonferroni,S1c vs S2,-0.09129,,,0.92726,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S1c vs S3,-1.55188,,,0.12069,1.0
+plant,wue_g_per_L,Dunn-Bonferroni,S2 vs S3,-1.46059,,,0.14413,1.0
